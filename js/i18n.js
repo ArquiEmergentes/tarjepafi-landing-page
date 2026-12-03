@@ -19,9 +19,9 @@ const TRANSLATIONS = {
     "nav.how": "How it works",
     "nav.segments": "Segments",
     "nav.faq": "FAQ",
-    "nav.contact": "Contact",
+    "nav.team": "Team",
 
-    "cta.contactUs": "Contact us",
+    "cta.webApp": "Go to web app",
     "cta.seeFeatures": "See features",
 
     "hero.title": "Attendance, access and occupancy in a single credential",
@@ -76,39 +76,22 @@ const TRANSLATIONS = {
     "faq.q3": "What happens if a reader loses its connection?",
     "faq.a3": "Readers keep working offline: they store each read locally and send it to the platform as soon as the connection is restored, so no attendance or access event is lost.",
     "faq.q4": "How much does TarjePAFI cost?",
-    "faq.a4": "The cost depends on the number of readers, venues and users on each campus. Contact us and we will prepare a proposal tailored to your institution.",
+    "faq.a4": "The cost depends on the number of readers, venues and users on each campus. Write to us and we will prepare a proposal tailored to your institution.",
     "faq.q5": "Who can see the information collected?",
     "faq.a5": "Only authorized administrative staff can sign in to the web platform, and every access event is kept in an audit log to protect the privacy of students and staff.",
     "faq.q6": "Can I book a study room with my credential?",
     "faq.a6": "Yes. Once booked, the room is activated when you tap your credential on its reader. Bookings not activated within the first 10 minutes are released so other students can use the space.",
 
-    "contact.title": "Have questions? Contact us",
-    "contact.text": "Leave us your details and our technical team will get in touch to give you a personalized demo of the platform.",
-
-    "modal.title": "Contact us",
-    "modal.text": "Leave us your question and our team will reply shortly.",
-
-    "form.name": "Name",
-    "form.namePh": "Enter your name",
-    "form.email": "Email",
-    "form.emailPh": "Enter your email",
-    "form.institution": "Institution",
-    "form.institutionPh": "Enter your institution",
-    "form.message": "Message",
-    "form.messagePh": "Tell us about your question or need.",
-    "form.submit": "Send",
-    "form.sending": "Sending...",
-    "form.success": "Message sent. Thank you for contacting us.",
-    "form.errRequired": "This field is required.",
-    "form.errEmail": "Enter a valid email, for example name@university.edu.",
-    "form.errMessage": "Write at least 10 characters.",
+    "team.title": "Our team",
+    "videoTeam.title": "About the team",
+    "videoProduct.title": "About the product",
 
     "footer.privacy": "Privacy",
-    "footer.contact": "Contact",
+    "footer.webApp": "Web app",
     "footer.social": "Social media",
 
     "privacy.title": "Privacy notice",
-    "privacy.text": "The information you send through the contact form is used only to answer your inquiry and schedule a demo. PAFI Solutions does not share it with third parties."
+    "privacy.text": "PAFI Solutions uses the information collected by the platform only to manage attendance, access and occupancy on campus, and does not share it with third parties."
   },
 
   es: {
@@ -126,9 +109,9 @@ const TRANSLATIONS = {
     "nav.how": "Cómo funciona",
     "nav.segments": "Segmentos",
     "nav.faq": "FAQ",
-    "nav.contact": "Contacto",
+    "nav.team": "Equipo",
 
-    "cta.contactUs": "Contáctanos",
+    "cta.webApp": "Ir a la web app",
     "cta.seeFeatures": "Ver funcionalidades",
 
     "hero.title": "Asistencia, accesos y aforo en una sola credencial",
@@ -183,38 +166,21 @@ const TRANSLATIONS = {
     "faq.q3": "¿Qué pasa si un lector pierde la conexión?",
     "faq.a3": "Los lectores siguen funcionando sin conexión: guardan cada lectura localmente y la envían a la plataforma apenas se restablece la conexión, por lo que no se pierde ningún evento de asistencia o acceso.",
     "faq.q4": "¿Cuánto cuesta TarjePAFI?",
-    "faq.a4": "El costo depende de la cantidad de lectores, recintos y usuarios de cada campus. Contáctanos y prepararemos una propuesta a la medida de tu institución.",
+    "faq.a4": "El costo depende de la cantidad de lectores, recintos y usuarios de cada campus. Escríbenos y prepararemos una propuesta a la medida de tu institución.",
     "faq.q5": "¿Quién puede ver la información recolectada?",
     "faq.a5": "Solo el personal administrativo autorizado puede ingresar a la plataforma web, y cada evento de acceso queda registrado en un log de auditoría para proteger la privacidad de estudiantes y colaboradores.",
     "faq.q6": "¿Puedo reservar una sala de estudio con mi credencial?",
     "faq.a6": "Sí. Una vez reservada, la sala se activa al acercar tu credencial a su lector. Las reservas que no se activan en los primeros 10 minutos se liberan para que otros estudiantes puedan usar el espacio.",
 
-    "contact.title": "¿Tienes dudas? Contáctanos",
-    "contact.text": "Déjenos sus datos y nuestro equipo técnico se pondrá en contacto para brindarle una demostración personalizada de la plataforma.",
-
-    "modal.title": "Contáctanos",
-    "modal.text": "Déjanos tu consulta y nuestro equipo te responderá a la brevedad.",
-
-    "form.name": "Nombre",
-    "form.namePh": "Ingresa tu nombre",
-    "form.email": "Correo electrónico",
-    "form.emailPh": "Ingresa tu correo electrónico",
-    "form.institution": "Institución",
-    "form.institutionPh": "Ingresa tu institución",
-    "form.message": "Mensaje",
-    "form.messagePh": "Cuéntanos tu consulta o necesidad.",
-    "form.submit": "Enviar",
-    "form.sending": "Enviando...",
-    "form.success": "Mensaje enviado. Gracias por contactarnos.",
-    "form.errRequired": "Este campo es obligatorio.",
-    "form.errEmail": "Ingresa un correo válido, por ejemplo nombre@universidad.edu.",
-    "form.errMessage": "Escribe al menos 10 caracteres.",
+    "team.title": "Equipo de trabajo",
+    "videoTeam.title": "Sobre el equipo",
+    "videoProduct.title": "Sobre el producto",
 
     "footer.privacy": "Privacidad",
-    "footer.contact": "Contacto",
+    "footer.webApp": "Web app",
     "footer.social": "Redes sociales",
 
     "privacy.title": "Aviso de privacidad",
-    "privacy.text": "La información que envías mediante el formulario de contacto se usa únicamente para responder tu consulta y agendar una demostración. PAFI Solutions no la comparte con terceros."
+    "privacy.text": "PAFI Solutions usa la información que recolecta la plataforma únicamente para gestionar la asistencia, los accesos y el aforo del campus, y no la comparte con terceros."
   }
 };
