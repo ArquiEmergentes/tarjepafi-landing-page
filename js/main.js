@@ -46,6 +46,9 @@
     document.querySelectorAll("[data-i18n-alt]").forEach((el) => {
       el.setAttribute("alt", t(el.dataset.i18nAlt));
     });
+    document.querySelectorAll("[data-i18n-title]").forEach((el) => {
+      el.setAttribute("title", t(el.dataset.i18nTitle));
+    });
     document.querySelectorAll("[data-i18n-aria]").forEach((el) => {
       el.setAttribute("aria-label", t(el.dataset.i18nAria));
     });
@@ -56,7 +59,6 @@
 
     // Keep dynamic labels in sync
     updateMenuLabel();
-    document.querySelectorAll(".contact-form").forEach(refreshErrors);
   }
 
   function initLanguage() {
@@ -162,7 +164,7 @@
   }
 
   /* =========================================================
-     Modals: contact (US27) and privacy
+     Modals: privacy
      ========================================================= */
   let lastFocused = null;
 
@@ -172,8 +174,6 @@
     if (typeof dialog.showModal === "function") dialog.showModal();
     else dialog.setAttribute("open", "");
     document.body.classList.add("modal-open");
-    const firstField = dialog.querySelector("input, textarea");
-    if (firstField) firstField.focus();
   }
 
   function closeModal(dialog) {
@@ -182,12 +182,8 @@
   }
 
   function initModals() {
-    const contactModal = document.getElementById("contact-modal");
     const privacyModal = document.getElementById("privacy-modal");
 
-    document.querySelectorAll("[data-open-contact]").forEach((el) => {
-      el.addEventListener("click", () => openModal(contactModal));
-    });
     document.querySelectorAll("[data-open-privacy]").forEach((el) => {
       el.addEventListener("click", () => openModal(privacyModal));
     });
@@ -208,117 +204,11 @@
   }
 
   /* =========================================================
-     Contact form validation + simulated submit (US27)
+     Reveal on scroll
      ========================================================= */
-  const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-
-  function validateField(input) {
-    const value = input.value.trim();
-    if (!value) return "form.errRequired";
-    if (input.type === "email" && !EMAIL_RE.test(value)) return "form.errEmail";
-    if (input.name === "message" && value.length < 10) return "form.errMessage";
-    return null;
-  }
-
-  function showError(input, key) {
-    const field = input.closest(".field");
-    const error = field.querySelector(".field-error");
-    if (!error.id) error.id = input.id + "-error";
-
-    field.classList.toggle("has-error", Boolean(key));
-    input.setAttribute("aria-invalid", String(Boolean(key)));
-    if (key) {
-      error.dataset.errorKey = key;
-      error.textContent = t(key);
-      error.hidden = false;
-      input.setAttribute("aria-describedby", error.id);
-    } else {
-      delete error.dataset.errorKey;
-      error.textContent = "";
-      error.hidden = true;
-      input.removeAttribute("aria-describedby");
-    }
-  }
-
-  // Re-translate visible errors and status after a language change
-  function refreshErrors(form) {
-    form.querySelectorAll(".field-error[data-error-key]").forEach((el) => {
-      el.textContent = t(el.dataset.errorKey);
-    });
-    const status = form.querySelector(".form-status");
-    if (status && status.dataset.statusKey) status.textContent = t(status.dataset.statusKey);
-  }
-
-  function initForms() {
-    document.querySelectorAll(".contact-form").forEach((form) => {
-      const inputs = form.querySelectorAll(".field-input");
-      const submit = form.querySelector('[type="submit"]');
-      const status = form.querySelector(".form-status");
-
-      inputs.forEach((input) => {
-        input.addEventListener("blur", () => {
-          if (input.value.trim()) showError(input, validateField(input));
-        });
-        input.addEventListener("input", () => {
-          if (input.closest(".field").classList.contains("has-error")) {
-            showError(input, validateField(input));
-          }
-        });
-      });
-
-      form.addEventListener("submit", (e) => {
-        e.preventDefault();
-        status.textContent = "";
-        delete status.dataset.statusKey;
-
-        let firstInvalid = null;
-        inputs.forEach((input) => {
-          const err = validateField(input);
-          showError(input, err);
-          if (err && !firstInvalid) firstInvalid = input;
-        });
-        if (firstInvalid) {
-          firstInvalid.focus();
-          return;
-        }
-
-        // No backend for the landing page yet: simulate the request.
-        submit.disabled = true;
-        submit.textContent = t("form.sending");
-        window.setTimeout(() => {
-          submit.disabled = false;
-          submit.textContent = t("form.submit");
-          form.reset();
-          status.dataset.statusKey = "form.success";
-          status.textContent = t("form.success");
-        }, 800);
-      });
-    });
-  }
-
-  /* =========================================================
-     Floating contact button (mobile) + reveal on scroll
-     ========================================================= */
-  function initFab() {
-    const fab = document.querySelector(".fab");
-    const hero = document.querySelector(".hero");
-    const contact = document.getElementById("contact");
-    if (!fab || !hero || !("IntersectionObserver" in window)) {
-      if (fab) fab.classList.add("is-visible");
-      return;
-    }
-
-    let heroVisible = true;
-    let contactVisible = false;
-    const update = () => fab.classList.toggle("is-visible", !heroVisible && !contactVisible);
-
-    new IntersectionObserver(([entry]) => { heroVisible = entry.isIntersecting; update(); }).observe(hero);
-    new IntersectionObserver(([entry]) => { contactVisible = entry.isIntersecting; update(); }).observe(contact);
-  }
-
   function initReveal() {
     const items = document.querySelectorAll(
-      ".section-header, .feature-card, .step, .segment-card, .faq-item, .split-text, .media-photo, .form-panel"
+      ".section-header, .feature-card, .step, .segment-card, .faq-item, .split-text, .media-photo, .team-card, .video-frame"
     );
     if (!("IntersectionObserver" in window)) return;
 
@@ -347,7 +237,5 @@
   initScrollSpy();
   initFaq();
   initModals();
-  initForms();
-  initFab();
   initReveal();
 })();

@@ -41,9 +41,9 @@
           <li><a href="#how-it-works" class="nav-link" data-i18n="nav.how">How it works</a></li>
           <li><a href="#segments" class="nav-link" data-i18n="nav.segments">Segments</a></li>
           <li><a href="#faq" class="nav-link" data-i18n="nav.faq">FAQ</a></li>
-          <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+          <li><a href="#team" class="nav-link" data-i18n="nav.team">Team</a></li>
         </ul>
-        <button type="button" class="btn btn-dark btn-block nav-mobile-cta" data-open-contact data-i18n="cta.contactUs">Contact us</button>
+        <a href="https://tarje-pafi.netlify.app/" class="btn btn-dark btn-block nav-mobile-cta" target="_blank" rel="noopener" data-i18n="cta.webApp">Go to web app</a>
       </nav>
 
       <div class="header-actions">
@@ -51,7 +51,7 @@
           <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
           <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
         </div>
-        <button type="button" class="btn btn-dark header-cta" data-open-contact data-i18n="nav.contact">Contact</button>
+        <a href="https://tarje-pafi.netlify.app/" class="btn btn-dark header-cta" target="_blank" rel="noopener" data-i18n="cta.webApp">Go to web app</a>
         <button type="button" class="menu-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Open menu" data-i18n-aria="a11y.openMenu">
           <span class="menu-toggle-bar"></span>
           <span class="menu-toggle-bar"></span>
@@ -69,7 +69,7 @@
           <h1 id="hero-title" class="display-1" data-i18n="hero.title">Attendance, access and occupancy in a single credential</h1>
           <p class="lead" data-i18n="hero.text">Manage presence control, facility security and real-time monitoring of university spaces through NFC credentials and integrated IoT devices.</p>
           <div class="btn-row">
-            <button type="button" class="btn btn-primary" data-open-contact data-i18n="cta.contactUs">Contact us</button>
+            <a href="https://tarje-pafi.netlify.app/" class="btn btn-primary" target="_blank" rel="noopener" data-i18n="cta.webApp">Go to web app</a>
             <a href="#features" class="btn btn-outline" data-i18n="cta.seeFeatures">See features</a>
           </div>
         </div>
@@ -295,38 +295,57 @@
       </div>
     </section>
 
-    <!-- ===================== CONTACT (US27) ===================== -->
-    <section class="section section-muted" id="contact" aria-labelledby="contact-title">
-      <div class="container split split-contact">
-        <div class="split-text">
-          <h2 id="contact-title" class="display-2" data-i18n="contact.title">Have questions? Contact us</h2>
-          <p class="body-text" data-i18n="contact.text">Leave us your details and our technical team will get in touch to give you a personalized demo of the platform.</p>
+    <!-- ===================== TEAM ===================== -->
+    <section class="section section-muted" id="team" aria-labelledby="team-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="team-title" class="display-2" data-i18n="team.title">Our team</h2>
+        </header>
+        <div class="team-grid">
+          <article class="card team-card">
+            <img class="team-photo" src="assets/images/team/javier-gonzales.jpeg" width="160" height="160" loading="lazy" alt="Javier Sebastian Gonzales Alvarado">
+            <h3 class="card-title">Javier Sebastian Gonzales Alvarado</h3>
+          </article>
+          <article class="card team-card">
+            <img class="team-photo" src="assets/images/team/renzo-rivera.jpg" width="160" height="160" loading="lazy" alt="Renzo Sebastian Rivera Ratachi">
+            <h3 class="card-title">Renzo Sebastian Rivera Ratachi</h3>
+          </article>
+          <article class="card team-card">
+            <img class="team-photo" src="assets/images/team/bruce-via.jpeg" width="160" height="160" loading="lazy" alt="Bruce Via Luna">
+            <h3 class="card-title">Bruce Via Luna</h3>
+          </article>
+          <article class="card team-card">
+            <img class="team-photo" src="assets/images/team/erick-palomino.png" width="160" height="160" loading="lazy" alt="Erick Leonardo Palomino Fiestas">
+            <h3 class="card-title">Erick Leonardo Palomino Fiestas</h3>
+          </article>
+          <article class="card team-card">
+            <img class="team-photo" src="assets/images/team/piero-velarde.jpg" width="160" height="160" loading="lazy" alt="Piero Alberto Velarde Luyo">
+            <h3 class="card-title">Piero Alberto Velarde Luyo</h3>
+          </article>
         </div>
-        <div class="form-panel">
-          <form class="contact-form" novalidate>
-            <div class="field">
-              <label for="c-name" class="field-label" data-i18n="form.name">Name</label>
-              <input id="c-name" name="name" type="text" autocomplete="name" required class="field-input" placeholder="Enter your name" data-i18n-placeholder="form.namePh">
-              <p class="field-error" hidden></p>
-            </div>
-            <div class="field">
-              <label for="c-email" class="field-label" data-i18n="form.email">Email</label>
-              <input id="c-email" name="email" type="email" autocomplete="email" required class="field-input" placeholder="Enter your email" data-i18n-placeholder="form.emailPh">
-              <p class="field-error" hidden></p>
-            </div>
-            <div class="field">
-              <label for="c-institution" class="field-label" data-i18n="form.institution">Institution</label>
-              <input id="c-institution" name="institution" type="text" autocomplete="organization" required class="field-input" placeholder="Enter your institution" data-i18n-placeholder="form.institutionPh">
-              <p class="field-error" hidden></p>
-            </div>
-            <div class="field">
-              <label for="c-message" class="field-label" data-i18n="form.message">Message</label>
-              <textarea id="c-message" name="message" rows="4" required class="field-input field-textarea" placeholder="Tell us about your question or need." data-i18n-placeholder="form.messagePh"></textarea>
-              <p class="field-error" hidden></p>
-            </div>
-            <button type="submit" class="btn btn-primary btn-block" data-i18n="form.submit">Send</button>
-            <p class="form-status" role="status" aria-live="polite"></p>
-          </form>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT THE TEAM ===================== -->
+    <section class="section" id="about-team" aria-labelledby="about-team-title">
+      <div class="container container-narrow">
+        <header class="section-header">
+          <h2 id="about-team-title" class="display-2" data-i18n="videoTeam.title">About the team</h2>
+        </header>
+        <div class="video-frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/2XYNjpIjpU4" title="About the team" data-i18n-title="videoTeam.title" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT THE PRODUCT ===================== -->
+    <section class="section section-muted" id="about-product" aria-labelledby="about-product-title">
+      <div class="container container-narrow">
+        <header class="section-header">
+          <h2 id="about-product-title" class="display-2" data-i18n="videoProduct.title">About the product</h2>
+        </header>
+        <div class="video-frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/ExCFRnr1_3A" title="About the product" data-i18n-title="videoProduct.title" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         </div>
       </div>
     </section>
@@ -338,52 +357,12 @@
       <span class="footer-brand">TarjePAFI</span>
       <ul class="footer-links">
         <li><button type="button" class="footer-link" data-open-privacy data-i18n="footer.privacy">Privacy</button></li>
-        <li><a href="#contact" class="footer-link" data-i18n="footer.contact">Contact</a></li>
+        <li><a href="https://tarje-pafi.netlify.app/" class="footer-link" target="_blank" rel="noopener" data-i18n="footer.webApp">Web app</a></li>
         <li><a href="https://github.com/ArquiEmergentes" class="footer-link" target="_blank" rel="noopener" data-i18n="footer.social">Social media</a></li>
       </ul>
       <span class="footer-copy">© <span id="year">2026</span> PAFI Solutions</span>
     </div>
   </footer>
-
-  <!-- Floating contact button (mobile) -->
-  <button type="button" class="fab" data-open-contact aria-label="Contact us" data-i18n-aria="cta.contactUs">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></svg>
-  </button>
-
-  <!-- ===================== CONTACT MODAL (US27) ===================== -->
-  <dialog class="modal" id="contact-modal" aria-labelledby="modal-title">
-    <div class="modal-header">
-      <h2 id="modal-title" class="modal-title" data-i18n="modal.title">Contact us</h2>
-      <button type="button" class="modal-close" data-close-modal aria-label="Close" data-i18n-aria="a11y.close">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
-      </button>
-    </div>
-    <p class="modal-text" data-i18n="modal.text">Leave us your question and our team will reply shortly.</p>
-    <form class="contact-form" novalidate>
-      <div class="field">
-        <label for="m-name" class="field-label" data-i18n="form.name">Name</label>
-        <input id="m-name" name="name" type="text" autocomplete="name" required class="field-input" placeholder="Enter your name" data-i18n-placeholder="form.namePh">
-        <p class="field-error" hidden></p>
-      </div>
-      <div class="field">
-        <label for="m-email" class="field-label" data-i18n="form.email">Email</label>
-        <input id="m-email" name="email" type="email" autocomplete="email" required class="field-input" placeholder="Enter your email" data-i18n-placeholder="form.emailPh">
-        <p class="field-error" hidden></p>
-      </div>
-      <div class="field">
-        <label for="m-institution" class="field-label" data-i18n="form.institution">Institution</label>
-        <input id="m-institution" name="institution" type="text" autocomplete="organization" required class="field-input" placeholder="Enter your institution" data-i18n-placeholder="form.institutionPh">
-        <p class="field-error" hidden></p>
-      </div>
-      <div class="field">
-        <label for="m-message" class="field-label" data-i18n="form.message">Message</label>
-        <textarea id="m-message" name="message" rows="4" required class="field-input field-textarea" placeholder="Tell us about your question or need." data-i18n-placeholder="form.messagePh"></textarea>
-        <p class="field-error" hidden></p>
-      </div>
-      <button type="submit" class="btn btn-primary btn-block" data-i18n="form.submit">Send</button>
-      <p class="form-status" role="status" aria-live="polite"></p>
-    </form>
-  </dialog>
 
   <!-- ===================== PRIVACY MODAL ===================== -->
   <dialog class="modal" id="privacy-modal" aria-labelledby="privacy-title">
